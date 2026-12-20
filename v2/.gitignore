@@ -1,0 +1,5 @@
+# Ignorer .env et toutes ses variantes (.env.local, .env.production, etc.)
+.env*
+
+# ...mais garder le fichier d'exemple versionné
+!.env.example
